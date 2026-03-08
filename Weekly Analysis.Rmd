@@ -1,0 +1,57 @@
+---
+title: "Github"
+author: "Cloey Turiello"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+
+## Week One
+
+- In week one we learned how to create an R Markdown file, insert a code chunk, and used the R Markdown Cheatsheet to help us with formatting.
+- We also learned how to catorgorize senarios being wither classification or regression based on the factors in each senario. 
+
+## Week Two
+
+- In week two we learned how to explore the dataset using the summary() function and how to plot our results of the data.
+
+- We also learned how to handle missing values and create new feature engineering for new possible predictors to see how the factors relate to eachother to improve predicting linear models. 
+
+## Week Three
+
+- In week three we learned how to implament linear regression and predict the salary of college graduates with different perameters.
+
+- We also learned how to format equations in R MArkdown and justify our answers on interaction between varibles.
+
+## Week Four
+
+- In week four we learned how to create a logistic regression model to estimate the probabilites of students GPA based off of several factors. 
+
+- We also learned how to load packages into R Markdown and use data to compute a confusion matrix to analyse data to see the mistakes made by logistic regression.
+
+## Week Five
+
+- In week five we learned how to use poisson distribution with log link function to analyse variables that relate to pedestrian activities.
+
+- We also learned how to use a glm functions to handle more arguments in the dataset.
+
+## Week Six
+
+- In week six we learned how to build a tree model using the tree() function and how to prune the tree to plot the best tree model.
+
+- We also learned how to build a random forest model and gow to plot the variable importance to see the top predictors in the model.
+
+## Week Seven
+
+- In week seven we learned how to using clustering in R Markdown and how to determine the optimal number of clusters for the dataset. 
+
+- We also learned how to preform k-means clustering using the optimal number of clusters we found before. Then we learned how to visualize the clusters in different colors in a plot.
+
+## Week Eight
+
+- In week eight we learned the importance of documentation and gow to prepare and give presentations from the module. 
+
+- We also learned how to use git commands and how to create a GitHub account and upload our R Markdown file to it. 
+
+
+
